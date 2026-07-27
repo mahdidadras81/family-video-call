@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+body {
+  background: #1a1a2e;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#online-users {
+  margin: 15px 0;
+}
+
+.user-item {
+  background: #16213e;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.call-btn {
+  background: #0f3460;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.call-btn:hover {
+  background: #16537e;
+}
+
+.videos {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.video-box {
+  flex: 1;
+  min-width: 280px;
+}
+
+video {
+  width: 100%;
+  max-width: 400px;
+  background: #000;
+  border-radius: 10px;
+  aspect-ratio: 4/3;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+#hangupBtn {
+  background: #e94560;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#hangupBtn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}

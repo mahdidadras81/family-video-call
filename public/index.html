@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تماس تصویری خانوادگی</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📞 تماس تصویری خصوصی</h1>
+    <p>شناسه شما: <span id="my-id">در حال اتصال...</span></p>
+    <div id="online-users"></div>
+    <div class="videos">
+      <div class="video-box">
+        <h3>شما</h3>
+        <video id="localVideo" autoplay muted playsinline></video>
+      </div>
+      <div class="video-box">
+        <h3>طرف مقابل</h3>
+        <video id="remoteVideo" autoplay playsinline></video>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="hangupBtn" disabled>پایان تماس</button>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
